@@ -1,0 +1,5 @@
+C:\MouseMoverHelper\MouseMoverHelper.exe
+C:\MouseMoverHelper\MouseMoverHelper.dll
+C:\MouseMoverHelper\MouseMoverHelper.deps.json
+C:\MouseMoverHelper\MouseMoverHelper.runtimeconfig.json
+C:\MouseMoverHelper\MouseMoverHelper.pdb

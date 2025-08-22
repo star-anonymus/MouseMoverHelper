@@ -1,0 +1,5 @@
+C:\Users\OCS\source\repos\MouseMoverHelper\MouseMoverHelper\bin\Release\net8.0\MouseMoverHelper.exe
+C:\Users\OCS\source\repos\MouseMoverHelper\MouseMoverHelper\bin\Release\net8.0\MouseMoverHelper.dll
+C:\Users\OCS\source\repos\MouseMoverHelper\MouseMoverHelper\bin\Release\net8.0\MouseMoverHelper.deps.json
+C:\Users\OCS\source\repos\MouseMoverHelper\MouseMoverHelper\bin\Release\net8.0\MouseMoverHelper.runtimeconfig.json
+C:\Users\OCS\source\repos\MouseMoverHelper\MouseMoverHelper\bin\Release\net8.0\MouseMoverHelper.pdb

@@ -1,0 +1,14 @@
+C:\Users\OCS\source\repos\MouseMoverHelper\MouseMoverHelper\bin\Release\net8.0\MouseMoverHelper.exe
+C:\Users\OCS\source\repos\MouseMoverHelper\MouseMoverHelper\bin\Release\net8.0\MouseMoverHelper.deps.json
+C:\Users\OCS\source\repos\MouseMoverHelper\MouseMoverHelper\bin\Release\net8.0\MouseMoverHelper.runtimeconfig.json
+C:\Users\OCS\source\repos\MouseMoverHelper\MouseMoverHelper\bin\Release\net8.0\MouseMoverHelper.dll
+C:\Users\OCS\source\repos\MouseMoverHelper\MouseMoverHelper\bin\Release\net8.0\MouseMoverHelper.pdb
+C:\Users\OCS\source\repos\MouseMoverHelper\MouseMoverHelper\obj\Release\net8.0\MouseMoverHelper.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\OCS\source\repos\MouseMoverHelper\MouseMoverHelper\obj\Release\net8.0\MouseMoverHelper.AssemblyInfoInputs.cache
+C:\Users\OCS\source\repos\MouseMoverHelper\MouseMoverHelper\obj\Release\net8.0\MouseMoverHelper.AssemblyInfo.cs
+C:\Users\OCS\source\repos\MouseMoverHelper\MouseMoverHelper\obj\Release\net8.0\MouseMoverHelper.csproj.CoreCompileInputs.cache
+C:\Users\OCS\source\repos\MouseMoverHelper\MouseMoverHelper\obj\Release\net8.0\MouseMoverHelper.dll
+C:\Users\OCS\source\repos\MouseMoverHelper\MouseMoverHelper\obj\Release\net8.0\refint\MouseMoverHelper.dll
+C:\Users\OCS\source\repos\MouseMoverHelper\MouseMoverHelper\obj\Release\net8.0\MouseMoverHelper.pdb
+C:\Users\OCS\source\repos\MouseMoverHelper\MouseMoverHelper\obj\Release\net8.0\MouseMoverHelper.genruntimeconfig.cache
+C:\Users\OCS\source\repos\MouseMoverHelper\MouseMoverHelper\obj\Release\net8.0\ref\MouseMoverHelper.dll
